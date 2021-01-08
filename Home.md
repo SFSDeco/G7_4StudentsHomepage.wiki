@@ -2,7 +2,7 @@
 ## Overall Use Case
 More than ever before, 2020 has proven that...
 ## Roles within Team
-David-
+David- , Kanban, Wiki 
 
 Fabio-
 
