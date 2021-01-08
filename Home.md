@@ -11,4 +11,4 @@ Marcus- NavBar, Projektpage
 Maximilian- Home&Index
 
 ## Kanban Table
-Before the Project start, we created a Kanban table with the basic template. The "Assessment"-column was added for review and modifying purposes. Initial Phase had a timeframe of 2 days.
+Before the Project start, we created a Kanban table with the basic template. The "Assessment"-column was added for review and modifying purposes. Initial Phase had a timeframe of 2 days to create a basic structure to work with.
