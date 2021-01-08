@@ -2,13 +2,13 @@
 ## Overall Use Case
 More than ever before, 2020 has proven that...
 ## Roles within Team
-David- , Kanban, Wiki 
+David- FAQ, Kontakt, Kanban, Wiki 
 
-Fabio-
+Fabio- Login, Sign-Up
 
-Marcus-
+Marcus- NavBar, Projektpage
 
-Maximilian-
+Maximilian- Home&Index
 
 ## Kanban Table
-Before the Project start, we created a Kanban table with the basic...
+Before the Project start, we created a Kanban table with the basic template. The "Assessment"-column was added for review and modifying purposes. Initial Phase had a timeframe of 2 days.
