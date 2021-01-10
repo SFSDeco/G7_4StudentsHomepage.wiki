@@ -1,6 +1,6 @@
 # Welcome to the G7_4StudentsHomepage wiki!
 ## Overall Use Case
-More than ever before, 2020 has proven that...
+More than ever before, 2020 has proven that digital communication is a modern necessity and different analog methods are growing increasingly outdated. While obviously, human contact is irreplacable and often the most efficient way of communication, it can't and won't be possible 100% of the time. Distances, personal preferences and especially world wide pandemics can make these decisions increasingly difficult, whether it is inconvenient, uncomfortable or outright irresponsible. With this app, we aim to efficiently aid those seeking for the best possible and most fitting tutoring, while maintaining the casual convenience of a larger city.
 ## Roles within Team
 David- FAQ, Kontakt, Kanban, Wiki 
 
