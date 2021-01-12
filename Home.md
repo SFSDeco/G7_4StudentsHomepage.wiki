@@ -1,4 +1,5 @@
 # Welcome to the G7_4StudentsHomepage wiki!
+**Link to the Website:** https://sfsdeco.github.io/G7_4StudentsHomepage/
 ## Overall Use Case
 More than ever before, 2020 has proven that digital communication is a modern necessity and different analog methods are growing increasingly outdated. While obviously, human contact is irreplacable and often the most efficient way of communication, it can't and won't be possible 100% of the time. Distances, personal preferences and especially world wide pandemics can make these decisions increasingly difficult, whether it is inconvenient, uncomfortable or outright irresponsible. With this app, we aim to efficiently aid those seeking for the best possible and most fitting tutoring, while maintaining the casual convenience of a larger city. 4Students will also serve those seeking to tutor, by providing a clean, centralized platform where you can not only manage your contacts, but also have access to fully integrated video-call, chat and payment services, which will make tutoring not only more accessible, but, again, much more convenient.
 
